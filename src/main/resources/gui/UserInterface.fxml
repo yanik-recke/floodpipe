@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<BorderPane fx:id="brdrPnWindow" xmlns="http://javafx.com/javafx/17.0.2-ea" xmlns:fx="http://javafx.com/fxml/1" fx:controller="gui.UserInterfaceController">
+   <top>
+      <MenuBar BorderPane.alignment="CENTER">
+        <menus>
+          <Menu fx:id="parentButtonGame" mnemonicParsing="false" text="Spiel">
+            <items>
+              <MenuItem fx:id="menuItemNewGame" mnemonicParsing="false" onAction="#onNewGameClick" text="Spiel" />
+                  <MenuItem fx:id="menuItemSaveGame" mnemonicParsing="false" onAction="#onSaveGameClick" text="Spiel speichern (Strg + S)" />
+                  <MenuItem fx:id="menuItemLoadGame" mnemonicParsing="false" onAction="#onLoadGameClick" text="Spiel laden" />
+                  <MenuItem fx:id="menuItemEndGame" mnemonicParsing="false" onAction="#onEndGameClick" text="Spiel beenden" />
+            </items>
+          </Menu>
+          <Menu fx:id="parentButtonOptions" mnemonicParsing="false" text="Optionen">
+            <items>
+              <MenuItem fx:id="menuItemSettings" mnemonicParsing="false" onAction="#onSettingsClick" text="Einstellungen öffnen" />
+                  <MenuItem fx:id="menuItemHelp" mnemonicParsing="false" onAction="#onHelpClick" text="Hilfe" />
+            </items>
+          </Menu>
+            <Menu fx:id="parentButtonEditor" mnemonicParsing="false" text="Editor">
+              <items>
+                <MenuItem fx:id="menuItemEditormode" mnemonicParsing="false" onAction="#onEditorModeClick" text="Editormodus aktivieren" />
+                  <MenuItem fx:id="menuItemRotateAll" disable="true" mnemonicParsing="false" onAction="#onRotateAllClick" text="Alle Rohre zufällig rotieren" />
+                  <MenuItem fx:id="menuItemNewEmptyField" disable="true" mnemonicParsing="false" onAction="#onNewEmptyFieldClick" text="Neues Spielfeld" />
+              </items>
+            </Menu>
+            <Menu mnemonicParsing="false" text="Cheats">
+              <items>
+                <MenuItem fx:id="menuItemSolveOne" mnemonicParsing="false" onAction="#onSolveOneClick" text="+ eins richtig" />
+                  <MenuItem fx:id="menuItemSolveAll" mnemonicParsing="false" onAction="#onSolveAllClick" text="Lösen" />
+              </items>
+            </Menu>
+        </menus>
+      </MenuBar>
+   </top>
+</BorderPane>

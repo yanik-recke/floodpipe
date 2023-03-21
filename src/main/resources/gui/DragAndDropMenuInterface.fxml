@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<BorderPane fx:id="brdrPn" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" xmlns="http://javafx.com/javafx/17.0.2-ea" xmlns:fx="http://javafx.com/fxml/1" fx:controller="gui.EditormodeController">
+   <left>
+      <VBox alignment="CENTER" BorderPane.alignment="CENTER">
+         <children>
+            <Label fx:id="cptnCol" alignment="CENTER" text="Anzahl Spalten:">
+               <VBox.margin>
+                  <Insets top="10.0" />
+               </VBox.margin>
+            </Label>
+            <Spinner fx:id="spnnrColCount" prefHeight="25.0" prefWidth="65.0">
+               <VBox.margin>
+                  <Insets bottom="15.0" left="20.0" right="20.0" top="5.0" />
+               </VBox.margin>
+            </Spinner>
+            <Label fx:id="cptnRows" layoutX="10.0" layoutY="10.0" text="Anzahl Reihen:" />
+            <Spinner fx:id="spnnrRowCount" prefHeight="25.0" prefWidth="65.0">
+               <VBox.margin>
+                  <Insets bottom="15.0" left="20.0" right="20.0" top="5.0" />
+               </VBox.margin>
+            </Spinner>
+            <CheckBox fx:id="chckBxOverflow" mnemonicParsing="false" text="Überlaufmodus">
+               <VBox.margin>
+                  <Insets bottom="15.0" left="15.0" right="15.0" />
+               </VBox.margin>
+            </CheckBox>
+         </children>
+      </VBox>
+   </left>
+</BorderPane>
