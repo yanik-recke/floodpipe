@@ -70,6 +70,12 @@ public class Game {
     }
 
 
+    public void solve() {
+        System.out.println("test");
+        Solver.startSolving(gameBoard.getGameField());
+    }
+
+
     /**
      * Mit diesem Konstruktor kann direkt eine Spielbrettbelegung
      * als String angenommen werden.

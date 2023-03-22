@@ -14,10 +14,7 @@ import javafx.scene.layout.*;
 import javafx.stage.FileChooser;
 import javafx.stage.Modality;
 import javafx.stage.Stage;
-import logic.Game;
-import logic.GameDataJSON;
-import logic.Position;
-import logic.PieceType;
+import logic.*;
 
 import java.io.*;
 import java.net.URISyntaxException;
@@ -866,6 +863,6 @@ public class UserInterfaceController implements Initializable {
     }
 
     public void onSolveAllClick(ActionEvent actionEvent) {
-
+        game.solve();
     }
 }

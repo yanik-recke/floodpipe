@@ -44,7 +44,7 @@ public class Piece {
      * @param openings - die Öffnungen
      */
     Piece(EnumSet<Opening> openings){
-        this.openings = openings;
+        this.openings = openings.clone();
 
         if(this.openings.size() == 1 && !this.openings.contains(Opening.NONE)) {
             this.pieceType = PieceType.DEADENDPIPE;

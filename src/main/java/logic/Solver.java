@@ -9,24 +9,24 @@ public class Solver {
 
     public static void main(String[] args) {
 
-        String strBoard =
-                """
-                        ┗┻┻┻┻┻┻┻┻┻┻┻┻┻┗
-                        ━━━━━━━━━━━━━━━
-                        ━━━━━━━━━━━━━━━
-                        ━━━━━━━━━━━━━━━
-                        ━━━━━━━━━━━━━━━
-                        ━━━━━━━━━━━━━━━
-                        ━━━━━━━━━━━━━━━
-                        ━━━━━━━━━━━━━━━
-                        ━━━━━━━━━━━━━━━
-                        ━━━━━━━━━━━━━━━
-                        ━━━━━━━━━━━━━━━
-                        ━━━━━━━━━━━━━━━
-                        ━━━━━━━━━━━━━━━
-                        ━━━━━━━━━━━━━━━
-                        ┗┻┻┻┻┻┻┻┻┻┻┻┻┻┗
-                        """;
+//        String strBoard =
+//                """
+//                        ┗┻┻┻┻┻┻┻┻┻┻┻┻┻┗
+//                        ━━━━━━━━━━━━━━━
+//                        ━━━━━━━━━━━━━━━
+//                        ━━━━━━━━━━━━━━━
+//                        ━━━━━━━━━━━━━━━
+//                        ━━━━━━━━━━━━━━━
+//                        ━━━━━━━━━━━━━━━
+//                        ━━━━━━━━━━━━━━━
+//                        ━━━━━━━━━━━━━━━
+//                        ━━━━━━━━━━━━━━━
+//                        ━━━━━━━━━━━━━━━
+//                        ━━━━━━━━━━━━━━━
+//                        ━━━━━━━━━━━━━━━
+//                        ━━━━━━━━━━━━━━━
+//                        ┗┻┻┻┻┻┻┻┻┻┻┻┻┻┗
+//                        """;
 
 
 //        String strBoard =
@@ -38,12 +38,28 @@ public class Solver {
 //                        ┗┻┻┻┗
 //                        """;
 
-//        String strBoard = """
-//                ┗━┗
-//                ┗━┗
-//                """;
+        String strBoard = """
+                ┓┏
+                ┓┓
+                """;
+
+        String temp = """
+                ┓┫┏
+                ┃┏┳
+                ┓┃┏
+                """;
 
         Board board = new Board(strBoard, false);
+
+        combinations = 0;
+        solve(board);
+        System.out.println(combinations);
+    }
+
+    public static void startSolving(Piece[][] gameField) {
+        combinations = 0;
+        Piece[][] temp = cloneField(gameField);
+        Board board = new Board(temp, false);
 
         solve(board);
         System.out.println(combinations);
@@ -129,6 +145,9 @@ public class Solver {
                     if ((isSolvable = isSolvable(field, set)) && board.checkIfFieldIsSolved(new Position(0, 0), field)) {
                         System.out.println(printField(field));
                     }
+
+                    System.out.println(printField(field));
+                    System.out.println("----");
 
                 }
             }
